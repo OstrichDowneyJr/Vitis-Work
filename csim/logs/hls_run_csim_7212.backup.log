@@ -1,0 +1,9 @@
+  **** HLS Build v2024.2 5238294
+WARNING: [HLS 200-2059] The 'syn.output.format' name is deprecated, use 'package.output.format' instead C:/Users/Janek/Documents/Vitis/make_vitis_understandable_again/hls_config.cfg(10)
+INFO: [HLS 200-2005] Using work_dir C:/Users/Janek/Documents/Vitis/make_vitis_understandable_again/csim 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+WARNING: [HLS 200-2059] The 'syn.output.format' name is deprecated, use 'package.output.format' instead C:/Users/Janek/Documents/Vitis/make_vitis_understandable_again/hls_config.cfg(10)
+ERROR: [HLS 200-1923] Found duplicate ini entry [hls] package.output.format  from C:/Users/Janek/Documents/Vitis/make_vitis_understandable_again/hls_config.cfg(5) and C:/Users/Janek/Documents/Vitis/make_vitis_understandable_again/hls_config.cfg(10)
+ERROR: Found duplicate ini entry [hls] package.output.format  from C:/Users/Janek/Documents/Vitis/make_vitis_understandable_again/hls_config.cfg(5) and C:/Users/Janek/Documents/Vitis/make_vitis_understandable_again/hls_config.cfg(10)
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 0 seconds. Total elapsed time: 1.137 seconds; peak allocated memory: 33.141 MB.

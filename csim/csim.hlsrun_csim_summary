@@ -1,0 +1,157 @@
+<ENTRY>
+{
+ "thisFile": "C:/Users\\Janek\\Documents\\Vitis\\make_vitis_understandable_again\\csim\\csim.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "11/25/25 21:46:52",
+ "timestampMillis": "1764103612969",
+ "buildStep": {
+  "cmdId": "046f8061-8d23-4742-a18f-8dee1ca07b2c",
+  "name": "vitis-run",
+  "logFile": "C:/Users\\Janek\\Documents\\Vitis\\make_vitis_understandable_again\\csim\\logs\\csim.steps.log",
+  "commandLine": "C:/Xilinx/Vitis/2024.2/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config ./hls_config.cfg --work_dir csim ",
+  "args": [
+   "--mode",
+   "hls",
+   "--csim",
+   "--config",
+   "./hls_config.cfg",
+   "--work_dir",
+   "csim"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\Janek\\Documents\\Vitis\\make_vitis_understandable_again"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/25/25 21:46:52",
+ "timestampMillis": "1764103612970",
+ "status": {
+  "cmdId": "046f8061-8d23-4742-a18f-8dee1ca07b2c",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "11/25/25 21:47:00",
+ "timestampMillis": "1764103620496",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Users\\Janek\\Documents\\Vitis\\make_vitis_understandable_again\\src\\duc.cpp",
+     "C:/Users\\Janek\\Documents\\Vitis\\make_vitis_understandable_again\\src\\dc.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2024.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "11/25/25 21:47:00",
+ "timestampMillis": "1764103620498",
+ "buildStep": {
+  "cmdId": "e9c45e61-1362-471a-a573-4671453520bc",
+  "name": "",
+  "logFile": "C:/Users\\Janek\\Documents\\Vitis\\make_vitis_understandable_again\\csim\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\Janek\\Documents\\Vitis\\make_vitis_understandable_again"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/25/25 21:47:00",
+ "timestampMillis": "1764103620499",
+ "status": {
+  "cmdId": "e9c45e61-1362-471a-a573-4671453520bc",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/25/25 21:47:14",
+ "timestampMillis": "1764103634642",
+ "status": {
+  "cmdId": "e9c45e61-1362-471a-a573-4671453520bc",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/25/25 21:47:14",
+ "timestampMillis": "1764103634764",
+ "status": {
+  "cmdId": "046f8061-8d23-4742-a18f-8dee1ca07b2c",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/25/25 21:47:14",
+ "timestampMillis": "1764103634765",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/25/25 21:47:14",
+ "timestampMillis": "1764103634765",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

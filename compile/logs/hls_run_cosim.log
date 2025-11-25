@@ -1,0 +1,5 @@
+  **** HLS Build v2024.2 5238294
+WARNING: [HLS 200-2059] The 'syn.output.format' name is deprecated, use 'package.output.format' instead C:/Users/Janek/Documents/Vitis/make_vitis_understandable_again/hls_config.cfg(10)
+INFO: [HLS 200-2005] Using work_dir C:/Users/Janek/Documents/Vitis/make_vitis_understandable_again/compile 
+ERROR: Must run -vppflow 'syn' before 'cosim' (missing file C:/Users/Janek/Documents/Vitis/make_vitis_understandable_again/compile/hls/syn)
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 0 seconds. Total elapsed time: 1.131 seconds; peak allocated memory: 31.520 MB.

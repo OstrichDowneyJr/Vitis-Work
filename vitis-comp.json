@@ -1,0 +1,12 @@
+{
+  "name": "make_vitis_understandable_again",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "make_vitis_understandable_again"
+  },
+  "template": "empty_hls_component"
+}

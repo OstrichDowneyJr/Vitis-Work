@@ -1,0 +1,10 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch CLANG as the compiler.
+make[1]: Entering directory 'C:/Users/Janek/Documents/Vitis/make_vitis_understandable_again/csim/hls/csim/build'
+   Compiling ../../../../src/duc_test.cpp in debug mode
+   Compiling ../../../../src/duc.cpp in debug mode
+   Generating csim.exe
+make[1]: Leaving directory 'C:/Users/Janek/Documents/Vitis/make_vitis_understandable_again/csim/hls/csim/build'
+============== Test passed 
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************
