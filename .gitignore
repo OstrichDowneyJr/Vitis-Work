@@ -1,5 +1,5 @@
 # Ignore build output directory
-/build
+/temp
 /export
 
 # Ignore object files and dependent files
